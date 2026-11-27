@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-11-19"
+    "asOf": "2026-11-27"
   },
   "income": {
     "pensionVA": 8700,
@@ -165,7 +165,7 @@
       "name": "Main",
       "state": {
         "meta": {
-          "asOf": "2026-11-19"
+          "asOf": "2026-11-27"
         },
         "income": {
           "pensionVA": 8700,
@@ -331,7 +331,7 @@
       "name": "SD move",
       "state": {
         "meta": {
-          "asOf": "2026-11-19"
+          "asOf": "2026-11-27"
         },
         "income": {
           "pensionVA": 8700,
@@ -502,7 +502,7 @@
       "name": "Kaizen Growth",
       "state": {
         "meta": {
-          "asOf": "2026-11-19"
+          "asOf": "2026-11-27"
         },
         "income": {
           "pensionVA": 8700,
@@ -540,18 +540,7 @@
             "amount": 1500
           }
         ],
-        "investments": [
-          {
-            "id": "0gz1trrikk3",
-            "name": "401(k) contribution",
-            "amount": 2800
-          },
-          {
-            "id": "8cf13jglztg",
-            "name": "Stock issuance",
-            "amount": 3500
-          }
-        ],
+        "investments": [],
         "accounts": [
           {
             "id": "4rryk9mikk3",

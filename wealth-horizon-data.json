@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-11-27"
+    "asOf": "2026-11-28"
   },
   "income": {
     "pensionVA": 8700,
@@ -61,36 +61,36 @@
     {
       "id": "5972fgvikk3",
       "name": "Robinhood",
-      "current": 320000,
-      "previous": 318000,
+      "current": 317900,
+      "previous": 320000,
       "liquid": true
     },
     {
       "id": "elqdxxgikk3",
       "name": "Acorns",
-      "current": 17750,
-      "previous": 17900,
+      "current": 16900,
+      "previous": 17750,
       "liquid": true
     },
     {
       "id": "mh3194oikk3",
       "name": "Vanguard Roth IRA",
-      "current": 155900,
-      "previous": 154275,
+      "current": 149850,
+      "previous": 155900,
       "liquid": false
     },
     {
       "id": "n9vauu7ikk3",
       "name": "TSP Combine Roth/Traditional",
-      "current": 260340,
-      "previous": 258930,
+      "current": 250900,
+      "previous": 260340,
       "liquid": false
     },
     {
       "id": "0j4hq6bikk3",
       "name": "Fidelity Salesforce 401k",
-      "current": 16475,
-      "previous": 15075,
+      "current": 17475,
+      "previous": 16475,
       "liquid": false
     }
   ],
@@ -165,7 +165,7 @@
       "name": "Main",
       "state": {
         "meta": {
-          "asOf": "2026-11-27"
+          "asOf": "2026-11-28"
         },
         "income": {
           "pensionVA": 8700,
@@ -226,36 +226,36 @@
           {
             "id": "5972fgvikk3",
             "name": "Robinhood",
-            "current": 320000,
-            "previous": 318000,
+            "current": 317900,
+            "previous": 320000,
             "liquid": true
           },
           {
             "id": "elqdxxgikk3",
             "name": "Acorns",
-            "current": 17750,
-            "previous": 17900,
+            "current": 16900,
+            "previous": 17750,
             "liquid": true
           },
           {
             "id": "mh3194oikk3",
             "name": "Vanguard Roth IRA",
-            "current": 155900,
-            "previous": 154275,
+            "current": 149850,
+            "previous": 155900,
             "liquid": false
           },
           {
             "id": "n9vauu7ikk3",
             "name": "TSP Combine Roth/Traditional",
-            "current": 260340,
-            "previous": 258930,
+            "current": 250900,
+            "previous": 260340,
             "liquid": false
           },
           {
             "id": "0j4hq6bikk3",
             "name": "Fidelity Salesforce 401k",
-            "current": 16475,
-            "previous": 15075,
+            "current": 17475,
+            "previous": 16475,
             "liquid": false
           }
         ],
@@ -331,7 +331,7 @@
       "name": "Kaizen Growth",
       "state": {
         "meta": {
-          "asOf": "2026-11-27"
+          "asOf": "2026-11-28"
         },
         "income": {
           "pensionVA": 8700,

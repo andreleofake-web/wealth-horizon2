@@ -95,11 +95,11 @@
     }
   ],
   "accountsGroups": {
-    "liquidExpanded": true,
-    "nonLiquidExpanded": true
+    "liquidExpanded": false,
+    "nonLiquidExpanded": false
   },
   "travelFund": {
-    "currentAmount": 4510,
+    "currentAmount": 5260,
     "monthlyContribution": 1500,
     "annualRatePct": 3.25,
     "spendFractionPct": 50
@@ -260,11 +260,11 @@
           }
         ],
         "accountsGroups": {
-          "liquidExpanded": true,
-          "nonLiquidExpanded": true
+          "liquidExpanded": false,
+          "nonLiquidExpanded": false
         },
         "travelFund": {
-          "currentAmount": 4510,
+          "currentAmount": 5260,
           "monthlyContribution": 1500,
           "annualRatePct": 3.25,
           "spendFractionPct": 50

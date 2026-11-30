@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-11-28"
+    "asOf": "2026-11-30"
   },
   "income": {
     "pensionVA": 8700,
@@ -61,15 +61,15 @@
     {
       "id": "5972fgvikk3",
       "name": "Robinhood",
-      "current": 317900,
-      "previous": 320000,
+      "current": 320000,
+      "previous": 317900,
       "liquid": true
     },
     {
       "id": "elqdxxgikk3",
       "name": "Acorns",
-      "current": 16900,
-      "previous": 17750,
+      "current": 17000,
+      "previous": 16900,
       "liquid": true
     },
     {
@@ -95,8 +95,8 @@
     }
   ],
   "accountsGroups": {
-    "liquidExpanded": false,
-    "nonLiquidExpanded": false
+    "liquidExpanded": true,
+    "nonLiquidExpanded": true
   },
   "travelFund": {
     "currentAmount": 5260,
@@ -165,7 +165,7 @@
       "name": "Main",
       "state": {
         "meta": {
-          "asOf": "2026-11-28"
+          "asOf": "2026-11-30"
         },
         "income": {
           "pensionVA": 8700,
@@ -226,15 +226,15 @@
           {
             "id": "5972fgvikk3",
             "name": "Robinhood",
-            "current": 317900,
-            "previous": 320000,
+            "current": 320000,
+            "previous": 317900,
             "liquid": true
           },
           {
             "id": "elqdxxgikk3",
             "name": "Acorns",
-            "current": 16900,
-            "previous": 17750,
+            "current": 17000,
+            "previous": 16900,
             "liquid": true
           },
           {
@@ -260,8 +260,8 @@
           }
         ],
         "accountsGroups": {
-          "liquidExpanded": false,
-          "nonLiquidExpanded": false
+          "liquidExpanded": true,
+          "nonLiquidExpanded": true
         },
         "travelFund": {
           "currentAmount": 5260,
@@ -331,7 +331,7 @@
       "name": "Kaizen Growth",
       "state": {
         "meta": {
-          "asOf": "2026-11-28"
+          "asOf": "2026-11-30"
         },
         "income": {
           "pensionVA": 8700,

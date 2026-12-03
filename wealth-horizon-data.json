@@ -95,7 +95,7 @@
     }
   ],
   "accountsGroups": {
-    "liquidExpanded": true,
+    "liquidExpanded": false,
     "nonLiquidExpanded": true
   },
   "travelFund": {
@@ -260,7 +260,7 @@
           }
         ],
         "accountsGroups": {
-          "liquidExpanded": true,
+          "liquidExpanded": false,
           "nonLiquidExpanded": true
         },
         "travelFund": {

@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-11-30"
+    "asOf": "2026-12-02"
   },
   "income": {
     "pensionVA": 8700,
@@ -61,8 +61,8 @@
     {
       "id": "5972fgvikk3",
       "name": "Robinhood",
-      "current": 320000,
-      "previous": 317900,
+      "current": 323000,
+      "previous": 320000,
       "liquid": true
     },
     {
@@ -75,15 +75,15 @@
     {
       "id": "mh3194oikk3",
       "name": "Vanguard Roth IRA",
-      "current": 149850,
-      "previous": 155900,
+      "current": 152000,
+      "previous": 149850,
       "liquid": false
     },
     {
       "id": "n9vauu7ikk3",
       "name": "TSP Combine Roth/Traditional",
-      "current": 250900,
-      "previous": 260340,
+      "current": 255200,
+      "previous": 250900,
       "liquid": false
     },
     {
@@ -165,7 +165,7 @@
       "name": "Main",
       "state": {
         "meta": {
-          "asOf": "2026-11-30"
+          "asOf": "2026-12-02"
         },
         "income": {
           "pensionVA": 8700,
@@ -226,8 +226,8 @@
           {
             "id": "5972fgvikk3",
             "name": "Robinhood",
-            "current": 320000,
-            "previous": 317900,
+            "current": 323000,
+            "previous": 320000,
             "liquid": true
           },
           {
@@ -240,15 +240,15 @@
           {
             "id": "mh3194oikk3",
             "name": "Vanguard Roth IRA",
-            "current": 149850,
-            "previous": 155900,
+            "current": 152000,
+            "previous": 149850,
             "liquid": false
           },
           {
             "id": "n9vauu7ikk3",
             "name": "TSP Combine Roth/Traditional",
-            "current": 250900,
-            "previous": 260340,
+            "current": 255200,
+            "previous": 250900,
             "liquid": false
           },
           {
@@ -331,7 +331,7 @@
       "name": "Kaizen Growth",
       "state": {
         "meta": {
-          "asOf": "2026-11-30"
+          "asOf": "2026-12-02"
         },
         "income": {
           "pensionVA": 8700,

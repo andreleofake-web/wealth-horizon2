@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-02"
+    "asOf": "2026-12-11"
   },
   "income": {
     "pensionVA": 8700,
@@ -165,7 +165,7 @@
       "name": "Main",
       "state": {
         "meta": {
-          "asOf": "2026-12-02"
+          "asOf": "2026-12-11"
         },
         "income": {
           "pensionVA": 8700,
@@ -331,16 +331,16 @@
       "name": "Kaizen Growth",
       "state": {
         "meta": {
-          "asOf": "2026-12-02"
+          "asOf": "2026-12-11"
         },
         "income": {
           "pensionVA": 8700,
-          "salary1st": 5500,
-          "salary2nd": 5500
+          "salary1st": 4600,
+          "salary2nd": 4600
         },
         "withhold": {
-          "pay1Invest": 10500,
-          "pay2Invest": 1750
+          "pay1Invest": 9500,
+          "pay2Invest": 1000
         },
         "expenses": [
           {
@@ -369,7 +369,13 @@
             "amount": 1500
           }
         ],
-        "investments": [],
+        "investments": [
+          {
+            "id": "ejwpq1xjb9i",
+            "name": "401k",
+            "amount": 2800
+          }
+        ],
         "accounts": [
           {
             "id": "4rryk9mikk3",

@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-11"
+    "asOf": "2026-12-15"
   },
   "income": {
     "pensionVA": 8700,
@@ -99,7 +99,7 @@
     "nonLiquidExpanded": true
   },
   "travelFund": {
-    "currentAmount": 5260,
+    "currentAmount": 6022,
     "monthlyContribution": 1500,
     "annualRatePct": 3.25,
     "spendFractionPct": 50
@@ -165,7 +165,7 @@
       "name": "Main",
       "state": {
         "meta": {
-          "asOf": "2026-12-11"
+          "asOf": "2026-12-15"
         },
         "income": {
           "pensionVA": 8700,
@@ -264,7 +264,7 @@
           "nonLiquidExpanded": true
         },
         "travelFund": {
-          "currentAmount": 5260,
+          "currentAmount": 6022,
           "monthlyContribution": 1500,
           "annualRatePct": 3.25,
           "spendFractionPct": 50
@@ -331,7 +331,7 @@
       "name": "Kaizen Growth",
       "state": {
         "meta": {
-          "asOf": "2026-12-11"
+          "asOf": "2026-12-15"
         },
         "income": {
           "pensionVA": 8700,

@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-15"
+    "asOf": "2026-12-21"
   },
   "income": {
     "pensionVA": 8700,
@@ -89,8 +89,8 @@
     {
       "id": "0j4hq6bikk3",
       "name": "Fidelity Salesforce 401k",
-      "current": 17475,
-      "previous": 16475,
+      "current": 19080,
+      "previous": 17475,
       "liquid": false
     }
   ],
@@ -165,7 +165,7 @@
       "name": "Main",
       "state": {
         "meta": {
-          "asOf": "2026-12-15"
+          "asOf": "2026-12-21"
         },
         "income": {
           "pensionVA": 8700,
@@ -254,8 +254,8 @@
           {
             "id": "0j4hq6bikk3",
             "name": "Fidelity Salesforce 401k",
-            "current": 17475,
-            "previous": 16475,
+            "current": 19080,
+            "previous": 17475,
             "liquid": false
           }
         ],
@@ -331,7 +331,7 @@
       "name": "Kaizen Growth",
       "state": {
         "meta": {
-          "asOf": "2026-12-15"
+          "asOf": "2026-12-21"
         },
         "income": {
           "pensionVA": 8700,

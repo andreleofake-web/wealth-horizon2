@@ -30,7 +30,7 @@
     {
       "id": "cg3nirpikk3",
       "name": "Car insurance",
-      "amount": 160
+      "amount": 200
     },
     {
       "id": "ejtyt0hikk3",
@@ -101,7 +101,7 @@
     "nonLiquidExpanded": true
   },
   "travelFund": {
-    "currentAmount": 6023,
+    "currentAmount": 6773,
     "monthlyContribution": 1500,
     "annualRatePct": 3.25,
     "spendFractionPct": 50
@@ -197,7 +197,7 @@
           {
             "id": "cg3nirpikk3",
             "name": "Car insurance",
-            "amount": 160
+            "amount": 200
           },
           {
             "id": "ejtyt0hikk3",
@@ -268,7 +268,7 @@
           "nonLiquidExpanded": true
         },
         "travelFund": {
-          "currentAmount": 6023,
+          "currentAmount": 6773,
           "monthlyContribution": 1500,
           "annualRatePct": 3.25,
           "spendFractionPct": 50

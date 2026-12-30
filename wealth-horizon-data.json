@@ -33,11 +33,6 @@
       "amount": 160
     },
     {
-      "id": "s4x7otsikk3",
-      "name": "Gym",
-      "amount": 100
-    },
-    {
       "id": "ejtyt0hikk3",
       "name": "Travel Fund - Fidelity",
       "amount": 1500
@@ -196,11 +191,6 @@
             "id": "cg3nirpikk3",
             "name": "Car insurance",
             "amount": 160
-          },
-          {
-            "id": "s4x7otsikk3",
-            "name": "Gym",
-            "amount": 100
           },
           {
             "id": "ejtyt0hikk3",

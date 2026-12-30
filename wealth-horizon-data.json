@@ -56,15 +56,15 @@
     {
       "id": "5972fgvikk3",
       "name": "Robinhood",
-      "current": 323000,
-      "previous": 320000,
+      "current": 325095,
+      "previous": 326000,
       "liquid": true
     },
     {
       "id": "elqdxxgikk3",
       "name": "Acorns",
-      "current": 17000,
-      "previous": 16900,
+      "current": 2825,
+      "previous": 17000,
       "liquid": true
     },
     {
@@ -84,17 +84,24 @@
     {
       "id": "0j4hq6bikk3",
       "name": "Fidelity Salesforce 401k",
-      "current": 19080,
-      "previous": 17475,
+      "current": 19290,
+      "previous": 19080,
       "liquid": false
+    },
+    {
+      "id": "p8ijvfx7be3",
+      "name": "Fidelity Brokerage",
+      "current": 13995,
+      "previous": 13994,
+      "liquid": true
     }
   ],
   "accountsGroups": {
-    "liquidExpanded": false,
+    "liquidExpanded": true,
     "nonLiquidExpanded": true
   },
   "travelFund": {
-    "currentAmount": 6022,
+    "currentAmount": 6023,
     "monthlyContribution": 1500,
     "annualRatePct": 3.25,
     "spendFractionPct": 50
@@ -216,15 +223,15 @@
           {
             "id": "5972fgvikk3",
             "name": "Robinhood",
-            "current": 323000,
-            "previous": 320000,
+            "current": 325095,
+            "previous": 326000,
             "liquid": true
           },
           {
             "id": "elqdxxgikk3",
             "name": "Acorns",
-            "current": 17000,
-            "previous": 16900,
+            "current": 2825,
+            "previous": 17000,
             "liquid": true
           },
           {
@@ -244,17 +251,24 @@
           {
             "id": "0j4hq6bikk3",
             "name": "Fidelity Salesforce 401k",
-            "current": 19080,
-            "previous": 17475,
+            "current": 19290,
+            "previous": 19080,
             "liquid": false
+          },
+          {
+            "id": "p8ijvfx7be3",
+            "name": "Fidelity Brokerage",
+            "current": 13995,
+            "previous": 13994,
+            "liquid": true
           }
         ],
         "accountsGroups": {
-          "liquidExpanded": false,
+          "liquidExpanded": true,
           "nonLiquidExpanded": true
         },
         "travelFund": {
-          "currentAmount": 6022,
+          "currentAmount": 6023,
           "monthlyContribution": 1500,
           "annualRatePct": 3.25,
           "spendFractionPct": 50

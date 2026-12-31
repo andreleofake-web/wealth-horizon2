@@ -56,43 +56,43 @@
     {
       "id": "5972fgvikk3",
       "name": "Robinhood",
-      "current": 325095,
-      "previous": 326000,
+      "current": 323200,
+      "previous": 325095,
       "liquid": true
     },
     {
       "id": "elqdxxgikk3",
       "name": "Acorns",
-      "current": 2825,
-      "previous": 17000,
+      "current": 2775,
+      "previous": 2825,
       "liquid": true
     },
     {
       "id": "mh3194oikk3",
       "name": "Vanguard Roth IRA",
-      "current": 153787,
-      "previous": 152000,
+      "current": 153785,
+      "previous": 153787,
       "liquid": false
     },
     {
       "id": "n9vauu7ikk3",
       "name": "TSP Combine Roth/Traditional",
-      "current": 255200,
-      "previous": 250900,
+      "current": 251525,
+      "previous": 255200,
       "liquid": false
     },
     {
       "id": "0j4hq6bikk3",
       "name": "Fidelity Salesforce 401k",
-      "current": 19290,
-      "previous": 19080,
+      "current": 19165,
+      "previous": 19290,
       "liquid": false
     },
     {
       "id": "p8ijvfx7be3",
       "name": "Fidelity Brokerage",
-      "current": 13995,
-      "previous": 13994,
+      "current": 13770,
+      "previous": 13995,
       "liquid": true
     }
   ],
@@ -133,7 +133,7 @@
         "id": "1koxutoikk3",
         "year": 2026,
         "amount": 815000,
-        "actual": null
+        "actual": 778850
       },
       {
         "id": "0e7l8wyikk3",
@@ -223,43 +223,43 @@
           {
             "id": "5972fgvikk3",
             "name": "Robinhood",
-            "current": 325095,
-            "previous": 326000,
+            "current": 323200,
+            "previous": 325095,
             "liquid": true
           },
           {
             "id": "elqdxxgikk3",
             "name": "Acorns",
-            "current": 2825,
-            "previous": 17000,
+            "current": 2775,
+            "previous": 2825,
             "liquid": true
           },
           {
             "id": "mh3194oikk3",
             "name": "Vanguard Roth IRA",
-            "current": 153787,
-            "previous": 152000,
+            "current": 153785,
+            "previous": 153787,
             "liquid": false
           },
           {
             "id": "n9vauu7ikk3",
             "name": "TSP Combine Roth/Traditional",
-            "current": 255200,
-            "previous": 250900,
+            "current": 251525,
+            "previous": 255200,
             "liquid": false
           },
           {
             "id": "0j4hq6bikk3",
             "name": "Fidelity Salesforce 401k",
-            "current": 19290,
-            "previous": 19080,
+            "current": 19165,
+            "previous": 19290,
             "liquid": false
           },
           {
             "id": "p8ijvfx7be3",
             "name": "Fidelity Brokerage",
-            "current": 13995,
-            "previous": 13994,
+            "current": 13770,
+            "previous": 13995,
             "liquid": true
           }
         ],
@@ -300,7 +300,7 @@
               "id": "1koxutoikk3",
               "year": 2026,
               "amount": 815000,
-              "actual": null
+              "actual": 778850
             },
             {
               "id": "0e7l8wyikk3",

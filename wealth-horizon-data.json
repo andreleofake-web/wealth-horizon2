@@ -49,8 +49,8 @@
     {
       "id": "4rryk9mikk3",
       "name": "NFCU Money Market Savings",
-      "current": 8500,
-      "previous": 7500,
+      "current": 4750,
+      "previous": 8500,
       "liquid": true
     },
     {
@@ -70,8 +70,8 @@
     {
       "id": "mh3194oikk3",
       "name": "Vanguard Roth IRA",
-      "current": 152000,
-      "previous": 149850,
+      "current": 153787,
+      "previous": 152000,
       "liquid": false
     },
     {
@@ -216,8 +216,8 @@
           {
             "id": "4rryk9mikk3",
             "name": "NFCU Money Market Savings",
-            "current": 8500,
-            "previous": 7500,
+            "current": 4750,
+            "previous": 8500,
             "liquid": true
           },
           {
@@ -237,8 +237,8 @@
           {
             "id": "mh3194oikk3",
             "name": "Vanguard Roth IRA",
-            "current": 152000,
-            "previous": 149850,
+            "current": 153787,
+            "previous": 152000,
             "liquid": false
           },
           {

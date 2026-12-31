@@ -1,6 +1,6 @@
 {
   "meta": {
-    "asOf": "2026-12-30"
+    "asOf": "2026-12-31"
   },
   "income": {
     "pensionVA": 8950,
@@ -167,7 +167,7 @@
       "name": "Main",
       "state": {
         "meta": {
-          "asOf": "2026-12-30"
+          "asOf": "2026-12-31"
         },
         "income": {
           "pensionVA": 8950,
@@ -335,7 +335,7 @@
       "name": "Kaizen Growth",
       "state": {
         "meta": {
-          "asOf": "2026-12-30"
+          "asOf": "2026-12-31"
         },
         "income": {
           "pensionVA": 8700,
